@@ -1,0 +1,8 @@
+config-banco.env
+frontend/node_modules/
+backend/target/
+backend/uploads/*
+!backend/uploads/.gitkeep
+.idea/
+*.iml
+.vscode/
